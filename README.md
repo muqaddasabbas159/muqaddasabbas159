@@ -38,8 +38,6 @@ My goal is to combine financial knowledge, compliance experience and analytical 
   <img src="https://img.shields.io/badge/Microsoft_Fabric-5B5FC7?style=for-the-badge&logo=microsoftfabric&logoColor=white" />
 </p>
 
-## 📜 Certifications & Professional Learning
-
 - ## 🏆 Certifications & Digital Badges
 
 ### Google
