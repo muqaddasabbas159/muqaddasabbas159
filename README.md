@@ -7,13 +7,9 @@
 ## 💼 About Me
 
 I am a Finance and Accounting professional with an M.Com degree in Accounting & Finance and 6 years of overall professional experience.
-
 My professional experience spans accounting operations, financial reporting, accounts payable and receivable, bank and vendor reconciliations, invoice and payment processing, compliance documentation, audit support and quality assurance.
-
 I have worked across finance, business operations and UK retrofit compliance documentation, developing a strong understanding of financial processes, operational controls and regulatory requirements.
-
 Alongside my finance background, I am building expertise in Data Analytics and Business Intelligence, using Excel, SQL, Power BI and Python to explore data, identify trends and generate meaningful business insights.
-
 My goal is to combine financial knowledge, compliance experience and analytical skills to support better business decisions.
 
 ## 🎓 Education
@@ -25,14 +21,22 @@ My goal is to combine financial knowledge, compliance experience and analytical 
 - **B.Com – Commerce**
   Punjab University, Lahore | 2014–2016
 
-## 🛠️ Technical Skills
+### 🧰 Tools & Technologies
 
-- **Finance & Accounting:** Financial Reporting, Accounts Payable, Accounts Receivable, Reconciliation, Invoice Processing
-- **ERP & Business Systems:** SAP, GEMS
-- **Data Analytics:** Microsoft Excel, SQL, Power BI, MySQL
-- **Programming:** Python, Pandas, NumPy (Learning)
-- **Compliance & Documentation:** PAS 2035, TrustMark, Audit Support, Quality Assurance
-- **Other Tools:** Microsoft Fabric, Dynamics 365 Finance (Learning)
+<p align="left">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/SAP-0FA4D6?style=for-the-badge&logo=sap&logoColor=white" />
+  <img src="https://img.shields.io/badge/GEMS-Finance_Tool-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PAS_Hub-Compliance_Tool-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TrustMark-Compliance-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PAS_2035-Retrofit_Compliance-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Microsoft_Fabric-5B5FC7?style=for-the-badge&logo=microsoftfabric&logoColor=white" />
+</p>
 
 ## 📜 Certifications & Professional Learning
 
